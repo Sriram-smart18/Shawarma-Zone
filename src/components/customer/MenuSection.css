@@ -1,0 +1,58 @@
+/* ─── MenuSection ───────────────────────────────────────────── */
+
+.menu-section {
+  margin-bottom: 32px;
+}
+
+.menu-section-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.menu-section-more {
+  text-align: center;
+  padding: 4px 0 8px;
+}
+
+.view-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-orange);
+  padding: 7px 20px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--accent-orange);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.view-more-btn:hover {
+  background: var(--accent-orange);
+  color: white;
+}
+
+/* ─── Premium Combo Showcase Grid ─── */
+.menu-section-list.combo-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 600px) {
+  .menu-section-list.combo-showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (min-width: 900px) {
+  .menu-section-list.combo-showcase-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+}

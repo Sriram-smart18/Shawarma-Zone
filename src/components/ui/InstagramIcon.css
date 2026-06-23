@@ -1,0 +1,10 @@
+.custom-instagram-icon {
+  transition: all var(--transition-fast);
+}
+
+/* When the parent is hovered, or the icon itself is hovered, apply the gradient to the stroke */
+*:hover > .custom-instagram-icon,
+.custom-instagram-icon:hover {
+  stroke: url(#igGradient);
+  transform: scale(1.1);
+}

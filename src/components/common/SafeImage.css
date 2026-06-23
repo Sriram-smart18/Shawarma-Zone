@@ -1,0 +1,21 @@
+.safe-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-tertiary);
+  border-radius: inherit;
+}
+
+.safe-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.safe-img.visible {
+  opacity: 1;
+}

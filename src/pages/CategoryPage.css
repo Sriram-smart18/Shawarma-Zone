@@ -1,0 +1,113 @@
+/* ─── CategoryPage ───────────────────────────────────────────── */
+
+.category-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: var(--bg-card);
+  cursor: pointer;
+  text-decoration: none;
+  margin-bottom: 24px;
+  transition: all var(--transition-fast);
+}
+
+.category-back-btn:hover {
+  border-color: var(--accent-orange);
+  color: var(--accent-orange);
+}
+
+.category-page-header {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.category-page-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+  letter-spacing: -0.5px;
+}
+
+.category-page-subtitle {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.category-empty {
+  text-align: center;
+  padding: 60px 0;
+  color: var(--text-muted);
+}
+
+/* ─── Image-free item list ─────────────────────────────────── */
+
+.category-item-list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Override card look for list rows — borderless, flat, compact */
+.category-item-list .food-card,
+.category-item-list .combo-card {
+  border-radius: 0;
+  border: none;
+  border-bottom: 1px solid var(--border-color);
+  padding: 11px 2px;
+  background: transparent;
+  gap: 0;
+}
+
+.category-item-list .food-card:first-child,
+.category-item-list .combo-card:first-child {
+  border-top: 1px solid var(--border-color);
+}
+
+.category-item-list .food-card:hover,
+.category-item-list .combo-card:hover {
+  background: var(--bg-tertiary);
+}
+
+/* Tighten up the body inside list mode */
+.category-item-list .food-card-body,
+.category-item-list .combo-card-body {
+  gap: 2px;
+}
+
+.category-item-list .food-card-top,
+.category-item-list .combo-card-top {
+  align-items: center;
+}
+
+.category-item-list .food-card-name,
+.category-item-list .combo-card-name {
+  font-size: 0.88rem;
+}
+
+.category-item-list .food-card-price,
+.category-item-list .combo-price {
+  font-size: 0.88rem;
+}
+
+.category-item-list .food-card-actions,
+.category-item-list .combo-card-footer {
+  margin-top: 3px;
+}
+
+/* Remove description in list mode */
+.category-item-list .food-card-desc,
+.category-item-list .combo-card-desc {
+  display: none;
+}
+
+/* Combo pricing in list mode */
+.category-item-list .combo-card-footer {
+  justify-content: space-between;
+}
